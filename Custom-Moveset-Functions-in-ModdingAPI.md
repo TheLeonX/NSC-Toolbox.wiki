@@ -1,15 +1,19 @@
 # Custom Moveset Functions
 This list isn't really big but...
-- [Enable/Disable BGM](#disablingenabling-bgm-236--me_enemy_disp_off-param-1--1)
-- [Changed Switch Moveset function](#upgrade-function-253--me_mot_upgrade)
-## Disabling/Enabling BGM (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
+- [Enable/Disable BGM](#disableenable-bgm)
+- [Switch Moveset function](#switch-moveset-function)
+## Disable/Enable BGM 
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
+
 This is custom function for disabling and enabling BGMs, really useful in case if you want to add custom BGMs during some cutscenes.
 
 Change Param 2 value for enabling/disabling BGM:
 - 0 - Disable
 - 1 - Enable
 
-## Upgrade function (253 = ME_MOT_UPGRADE)
+## Switch Moveset function
+> (253 = ME_MOT_UPGRADE)
+
 With ModdingAPI I changed code for switching moveset. Right now you can switch between this prm entries:
 1. prm_upgrade01
 2. prm_upgrade02
