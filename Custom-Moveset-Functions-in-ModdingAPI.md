@@ -31,6 +31,7 @@ You can add them with **Character Moveset Editor** in NSC Toolbox.
 > (19 = ME_SPTYPE_ACT_CANCEL_ON)
 
 With ModdingAPI I added additional types for cancelling actions (param 1).
+
 Default values:
 - 1 = JUMP CANCEL
 - 2 = ???
