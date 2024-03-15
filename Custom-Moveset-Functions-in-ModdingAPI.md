@@ -2,6 +2,7 @@
 This list isn't really big but...
 - [Enable/Disable BGM](#disableenable-bgm)
 - [Switch Moveset function](#switch-moveset-function)
+- [Action Cancel function](#action-cancel-function)
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
 
@@ -25,3 +26,30 @@ With ModdingAPI I changed code for switching moveset. Right now you can switch b
 
 This prm entries you can use in same order with param 1 value.
 You can add them with **Character Moveset Editor** in NSC Toolbox.
+
+## Action Cancel function
+> (19 = ME_SPTYPE_ACT_CANCEL_ON)
+
+With ModdingAPI I added additional types for cancelling actions (param 1).
+Default values:
+- 1 = JUMP CANCEL
+- 2 = ???
+- 3 = DASH CANCEL
+- 4 = COMBO CANCEL
+- 5 = GRAB CANCEL
+- 6 = JUTSU CANCEL
+- 7 = ???
+- 8 = ULTIMATE JUTSU CANCEL
+- 9 = WALK
+- 10 = JUTSU/COMBO CANCEL
+- 11 = ???
+- 12 = COMBO, JUTSU, ULTIMATE JUTSU, JUMP, SHURIKEN, GRAB, BLOCK, WALK, DASH CANCEL
+- 13 = ???
+- 14 = SHURIKEN CANCEL
+- 15 = ???
+
+Additional values:
+- 16 = COMBO, JUTSU, ULTIMATE, JUMP, GRAB, DASH CANCEL
+- 17 = SHURIKEN, JUTSU, ULTIMATE, JUMP, GRAB, DASH CANCEL
+- 18 = GRAB, SHURIKEN, JUTSU CANCEL
+- 19 = COMBO, JUTSU, ULTIMATE, JUMP, SHURIKEN, GRAB, DASH CANCEL
