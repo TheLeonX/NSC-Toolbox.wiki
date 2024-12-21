@@ -28,7 +28,7 @@ This prm entries you can use in same order with param 1 value.
 You can add them with **Character Moveset Editor** in NSC Toolbox.
 
 ## Action Cancel function
-> (19 = ME_SPTYPE_ACT_CANCEL_ON)
+> (25 = ME_SPTYPE_ACT_CANCEL_ON)
 
 With ModdingAPI I added additional types for cancelling actions (param 1).
 
