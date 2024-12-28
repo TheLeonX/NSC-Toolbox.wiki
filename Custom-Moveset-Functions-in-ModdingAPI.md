@@ -3,6 +3,7 @@ This list isn't really big but...
 - [Enable/Disable BGM](#disableenable-bgm)
 - [Switch Moveset function](#switch-moveset-function)
 - [Action Cancel function](#action-cancel-function)
+- [Add Condition Param](#add-condition-param)
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
 
@@ -54,3 +55,12 @@ Additional values:
 - 17 = SHURIKEN, JUTSU, ULTIMATE, JUMP, GRAB, DASH CANCEL
 - 18 = GRAB, SHURIKEN, JUTSU CANCEL
 - 19 = COMBO, JUTSU, ULTIMATE, JUMP, SHURIKEN, GRAB, DASH CANCEL
+
+## Add Condition Param
+> (121 = ME_ADD_CONDITION_PARAM)
+
+With ModdingAPI I added setting for applying status to player
+
+Change Param 2 value for applying condition:
+- 0 - Opponent
+- 1 - Player
