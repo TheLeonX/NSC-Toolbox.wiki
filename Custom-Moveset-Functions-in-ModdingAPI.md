@@ -1,9 +1,10 @@
 # Custom Moveset Functions
 This list isn't really big but...
 - [Enable/Disable BGM](#disableenable-bgm)
-- [Switch Moveset function](#switch-moveset-function)
-- [Action Cancel function](#action-cancel-function)
+- [Switch Moveset Function](#switch-moveset-function)
+- [Action Cancel Function](#action-cancel-function)
 - [Add Condition Param](#add-condition-param)
+- [Change Stage Function](#change-stage-function)
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
 
@@ -64,3 +65,14 @@ With ModdingAPI I added setting for applying status to player
 Change Param 2 value for applying condition:
 - 0 - Opponent
 - 1 - Player
+
+## Change Stage Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 2)
+
+With ModdingAPI I added function for changing in-game stage in real time.
+
+Use stage name for **String param** like "STAGE_SI33A".
+
+Change Param 2 value for changing stage:
+- 0 - Change on new stage
+- 1 - Change on default stage
