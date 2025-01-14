@@ -1,10 +1,20 @@
 # Custom Moveset Functions
-This list isn't really big but...
-- [Enable/Disable BGM](#disableenable-bgm)
-- [Switch Moveset Function](#switch-moveset-function)
-- [Action Cancel Function](#action-cancel-function)
-- [Add Condition Param](#add-condition-param)
-- [Change Stage Function](#change-stage-function)
+1. [Enable/Disable BGM](#disableenable-bgm)
+2. [Change Stage Function](#change-stage-function)
+3. [Change Skill Function](#change-skill-function)
+4. [Change Animation Speed Function](#change-animation-speed-function)
+5. [Change Animation Timed Speed Function](#change-animation-timed-speed-function)
+6. [Play Blur Function](#play-blur-function)
+7. [Change FOV Function](#change-fov-function)
+8. [Change Walk Speed Function](#change-walk-speed-function)
+9. [Change Jump Height Function](#change-jump-height-function)
+10. [Set Player Param Function](#set-player-param-function)
+11. [Change Player Param Function](#change-player-param-function)
+12. [Set Player Visibility Function](#set-player-visibility-function)
+13. [Enable D-Pad Animation Function](#enable-d-pad-animation-function)
+14. [Switch Moveset Function](#switch-moveset-function)
+15. [Action Cancel Function](#action-cancel-function)
+16. [Add Condition Param](#add-condition-param)
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
 
@@ -76,3 +86,145 @@ Use stage name for **String param** like "STAGE_SI33A".
 Change Param 2 value for changing stage:
 - 0 - Change on new stage
 - 1 - Change on default stage
+
+
+## Change Skill Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 3)
+
+This function will let you change jutsu index.
+
+Change Param 2 for selecting jutsu:
+- 0 - Jutsu 1
+- 1 - Jutsu 2
+- 2 - Ultimate Jutsu
+
+Change Param 3 for selecting jutsu's index:
+- 0-5 for Jutsu 1 and Jutsu 2
+- 0-3 for Ultimate Jutsu
+
+
+## Change Animation Speed Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 4)
+
+This function will let you change animation speed for characters.
+We already have function for that in game, but this function working a lil bit smoother comparing to vanilla function.
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 4 for changing speed.
+- 1.0f is default speed.
+
+
+## Change Animation Timed Speed Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 5)
+
+This function doing same thing as previous function but for specific duration. It works for player and for enemy!
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 for changing duration.
+- 1 is equal to 1 frame.
+
+Change Param 4 for changing speed.
+- 1.0f is default speed.
+
+## Play Blur Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 6)
+
+This function does nothing special but playing blur effect which you can see in Storm 4 during armor break. It also freezes game during that blur.
+
+## Change FOV Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 7)
+
+This function will let you change camera FOV in game.
+
+Change Param 4 to change camera FOV.
+- -1.0f is default FOV.
+
+## Change Walk Speed Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 8)
+
+This function can be useful if you making moveset with different states, if you want to keep walk speed always same, its better to edit in DuelPlayerParam itself.
+
+Change Param 4 to change walk speed.
+- 1.0f is default speed.
+
+## Change Jump Height Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 9)
+
+This function will let you change jump height.
+
+Change Param 4 to change jump height.
+- 1.0f is default height.
+
+
+## Set Player Param Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 10)
+
+This function will let you set character parameters.
+
+Change Param 2 for selecting parameters:
+- 0 - Health
+- 1 - Max Health
+- 2 - Chakra
+- 3 - Max Chakra
+- 4 - Substitution Jutsu Bar
+- 5 - Max Substitution Jutsu Bar
+
+Change Param 3 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 4 for setting parameter value:
+- Default value is 100.0f
+
+Max Health, Chakra and Sub also changing current health, chakra and sub to avoid bugs in game.
+
+## Change Player Param Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 11)
+
+This function will let you change character parameters.
+
+Change Param 2 for selecting parameters:
+- 0 - Health
+- 1 - Max Health
+- 2 - Chakra
+- 3 - Max Chakra
+- 4 - Substitution Jutsu Bar
+- 5 - Max Substitution Jutsu Bar
+
+Change Param 3 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 4 for changing parameter value:
+- Your value will be added to current value.
+
+Max Health, Chakra and Sub also changing current health, chakra and sub to avoid bugs in game.
+
+
+## Set Player Visibility Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 12)
+
+This function works pretty similar to ME_ENEMY_DISP_OFF function, but it keep your controls. This function just hiding model itself.
+
+Change Param 2 value for applying effect:
+- 0 - Invisible
+- 1 - Visible
+
+
+## Enable D-Pad Animation Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 13)
+
+This function will let you to enable Kaguya's D-Pad animation during normal state of character.
+
+Change Param 2 value for applying effect:
+- 0 - Disable
+- 1 - Enable
+
+> [!CAUTION]
+> This function disabling Kaguya's D-Pad animation. For returning it back, add this function in PL_ANM_NUT with enabled param 2. If you don't use this function, it won't affect Kaguya's D-Pad animation.
