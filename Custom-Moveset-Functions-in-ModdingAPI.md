@@ -46,12 +46,12 @@ With ModdingAPI I added additional types for cancelling actions (param 1).
 
 Default values:
 - 1 = JUMP CANCEL
-- 2 = ???
+- 2 = NINJA MOVE
 - 3 = DASH CANCEL
 - 4 = COMBO CANCEL
 - 5 = GRAB CANCEL
 - 6 = JUTSU CANCEL
-- 7 = ???
+- 7 = AWAKENING ACTION
 - 8 = ULTIMATE JUTSU CANCEL
 - 9 = WALK
 - 10 = JUTSU/COMBO CANCEL
