@@ -12,9 +12,14 @@
 11. [Change Player Param Function](#change-player-param-function)
 12. [Set Player Visibility Function](#set-player-visibility-function)
 13. [Enable D-Pad Animation Function](#enable-d-pad-animation-function)
-14. [Switch Moveset Function](#switch-moveset-function)
-15. [Action Cancel Function](#action-cancel-function)
-16. [Add Condition Param](#add-condition-param)
+14. [Enable Control Function](#enable-control-function)
+15. [Disable Control Function](#disable-control-function)
+16. [Change Control Timed Function](#change-control-timed-function)
+17. [Set Awakening Action Charge](#set-awakening-action-charge)
+18. [Switch Moveset Function](#switch-moveset-function)
+19. [Action Cancel Function](#action-cancel-function)
+20. [Add Condition Param](#add-condition-param)
+
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
 
@@ -228,3 +233,112 @@ Change Param 2 value for applying effect:
 
 > [!CAUTION]
 > This function disabling Kaguya's D-Pad animation. For returning it back, add this function in PL_ANM_NUT with enabled param 2. If you don't use this function, it won't affect Kaguya's D-Pad animation.
+
+## Enable Control Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 14)
+
+This function will let you enable actions after disabling them.
+> This wont let you get ultimate jutsu in awakening or bring back tilt with chakra syuriken cuz controls were completely removed.
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 for selecting action:
+- 0 - PL_ANM_ATKs
+- 1 - Ultimate Jutsu
+- 2 - Jutsu 1 and Jutsu 2
+- 3 - PL_ANM_PRJs
+- 4 - Grab
+- 5 - Substitution Jutsu
+- 6 - Guard
+- 7 - Chakra Load
+- 8 - Movement controls and chakra
+- 9 - Jump
+- 10 - Ninja Movement
+- 11 - Air Dash
+- 12 - Land Dash
+- 13 - D-pad Items (not actions)
+- 14 - Leader Switch
+- 15 - Awakening
+- 16 - Supports
+- 17 - Counter Attack
+
+## Disable Control Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 15)
+
+This function will let you disable actions.
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 for selecting action:
+- 0 - PL_ANM_ATKs
+- 1 - Ultimate Jutsu
+- 2 - Jutsu 1 and Jutsu 2
+- 3 - PL_ANM_PRJs
+- 4 - Grab
+- 5 - Substitution Jutsu
+- 6 - Guard
+- 7 - Chakra Load
+- 8 - Movement controls and chakra
+- 9 - Jump
+- 10 - Ninja Movement
+- 11 - Air Dash
+- 12 - Land Dash
+- 13 - D-pad Items (not actions)
+- 14 - Leader Switch
+- 15 - Awakening
+- 16 - Supports
+- 17 - Counter Attack
+
+## Change Control Timed Function
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 16)
+
+This function will let you disable actions for specific duration.
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 for selecting action:
+- 0 - PL_ANM_ATKs
+- 1 - Ultimate Jutsu
+- 2 - Jutsu 1 and Jutsu 2
+- 3 - PL_ANM_PRJs
+- 4 - Grab
+- 5 - Substitution Jutsu
+- 6 - Guard
+- 7 - Chakra Load
+- 8 - Movement controls and chakra
+- 9 - Jump
+- 10 - Ninja Movement
+- 11 - Air Dash
+- 12 - Land Dash
+- 13 - D-pad Items (not actions)
+- 14 - Leader Switch
+- 15 - Awakening
+- 16 - Supports
+- 17 - Counter Attack
+
+Change Param 4 for setting duration in seconds.
+
+## Set Awakening Action Charge
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 17)
+
+This function will let you change charge of every awakening action.
+
+Change Param 2 for selecting character:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 for selecting awakening action:
+- 0 - All Actions
+- 1 - Up Action
+- 2 - Down Action
+- 3 - Left Action
+- 4 - Right Action
+
+Change Param 4 for setting charge of action:
+- Default value is 100.0f
