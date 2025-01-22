@@ -16,9 +16,11 @@
 15. [Disable Control Function](#disable-control-function)
 16. [Change Control Timed Function](#change-control-timed-function)
 17. [Set Awakening Action Charge](#set-awakening-action-charge)
-18. [Switch Moveset Function](#switch-moveset-function)
-19. [Action Cancel Function](#action-cancel-function)
-20. [Add Condition Param](#add-condition-param)
+
+# Updated Vanilla functions
+1. [Switch Moveset Function](#switch-moveset-function)
+2. [Action Cancel Function](#action-cancel-function)
+3. [Add Condition Param](#add-condition-param)
 
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
