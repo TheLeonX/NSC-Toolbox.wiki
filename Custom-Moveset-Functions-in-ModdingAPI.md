@@ -80,7 +80,7 @@ Additional values:
 With ModdingAPI I added setting for applying status to player
 
 Change Param 2 value for applying condition:
-- 0 - Opponent
+- 0 - Enemy
 - 1 - Player
 
 ## Change Stage Function
