@@ -16,12 +16,14 @@
 15. [Disable Control Function](#disable-control-function)
 16. [Change Control Timed Function](#change-control-timed-function)
 17. [Set Awakening Action Charge](#set-awakening-action-charge)
-18. [Add Camera Effect Function](#add-camera-effect-function)
+
 
 # Updated Vanilla functions
 1. [Switch Moveset Function](#switch-moveset-function)
 2. [Action Cancel Function](#action-cancel-function)
 3. [Add Condition Param](#add-condition-param)
+
+***
 
 ## Disable/Enable BGM 
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 1)
@@ -345,23 +347,3 @@ Change Param 3 for selecting awakening action:
 
 Change Param 4 for setting charge of action:
 - Default value is 100.0f
-
-## Add Camera Effect Function
-> (236 = ME_ENEMY_DISP_OFF, Param 1 = 18)
-
-This function will let you add camera effects similar to what Mecha Naruto have in grab.
-> Kaguya's effect is similar but wont work, you need to do it same way like Mecha Naruto's effect was done.
-
-Add String Param for selecting effect:
-- String Param have to name of projectile entry, like COMBO1, COMBO2 and etc, BUT you can use anything w/o any limit (for example, CAMERA_EFFECT01).
-
-For Projectile Entry you have to add path of effect and name of animation.
-
-Projectile entry will look like that:
-- Projectile Name: CAMERA_EFFECT01
-- Skill File Name: data/spc/4mnreff1.xfbin
-- Skill Entry Name: 4mnreff1_hola1_ui
-
-Function will have string param "CAMERA_EFFECT01".
-
-![Снимок](https://github.com/user-attachments/assets/ee2dd730-eb33-41fd-8c0a-24b40601ba86)
