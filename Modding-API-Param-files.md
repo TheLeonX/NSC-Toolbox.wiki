@@ -8,3 +8,4 @@
 | specialInteractionManager.xfbin  | used for adding entries which will activate special interaction for Ultimate Jutsus.  |
 | susanooCondParam.xfbin  | used for fixing old susano jump for characters.  |
 | teamJutsuParam.xfbin  | used for activating team jutsus for characters (first value is count of CharIDs, rest is CharIDs). Replacing First Jutsu with SKL06.  |
+| defaultJutsuList.xfbin  | used for saving default jutsu ID for Team Jutsus and its proper change for supports.  |
