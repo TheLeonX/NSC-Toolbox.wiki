@@ -1,6 +1,7 @@
 | File  | Functionality |
 | ------------- | ------------- |
 | conditionprmManager.xfbin  | Used for adding entries in exe so you could use conditionprm.bin.xfbin file.  |
+| bgmManagerParam.xfbin | Used for changing background music for stages. |
 | pairSpSkillManagerParam.xfbin  | Used for adding entries in exe so you could use pairSpSkillCombinationParam.xfbin file.  |
 | partnerSlotParam.xfbin  | Used for adding entries which let you use character as a partner in game (similar to Akamaru).  |
 | ~~plAnmExpanderParam.xfbin (WIP)~~ | (doesn't work atm) used for expanding list of PL_ANM entries.  |
