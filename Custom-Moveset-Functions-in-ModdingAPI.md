@@ -16,6 +16,7 @@
 15. [Disable Control Function](#disable-control-function)
 16. [Change Control Timed Function](#change-control-timed-function)
 17. [Set Awakening Action Charge](#set-awakening-action-charge)
+18. [Color Convert](#color-convert)
 
 
 # Updated Vanilla functions
@@ -347,3 +348,24 @@ Change Param 3 for selecting awakening action:
 
 Change Param 4 for setting charge of action:
 - Default value is 100.0f
+
+## Color Convert
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 18)
+
+This function will let you use "color convert" fcurve through prm.
+
+Change Param 2 for enabling/disabling filter:
+- 0 - Disable
+- 1 - Enable
+
+Change Param 3 for selecting filter mode:
+- 0 - Black and White
+- 1 - Negative
+- 2 - b/w + negative
+- 3 - b/w + color filter
+- 4 - b/w + negative + color filter
+
+Change Param 4 for opacity of filter
+
+Change String Param for changing color of screen:
+for example, get hex color (e.x #E660B0), convert it from hex to decimal (from #E660B0 you will get "15098032") and write that value in string param to get color.
