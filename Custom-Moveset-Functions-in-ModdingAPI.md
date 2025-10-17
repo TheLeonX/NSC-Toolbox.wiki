@@ -17,6 +17,7 @@
 16. [Change Control Timed Function](#change-control-timed-function)
 17. [Set Awakening Action Charge](#set-awakening-action-charge)
 18. [Color Convert](#color-convert)
+19. [HUD Control](#hud-control)
 
 
 # Updated Vanilla functions
@@ -369,3 +370,15 @@ Change Param 4 for opacity of filter
 
 Change String Param for changing color of screen:
 for example, get hex color (e.x #E660B0), convert it from hex to decimal (from #E660B0 you will get "15098032") and write that value in string param to get color.
+
+## HUD Control
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 19)
+
+This function will let you disable/enable HUD in game.
+
+Change Param 2  to select mode:
+- 0 - Auto (disable/enable automatically)
+- 1 - Disable
+- 2 - Enable
+
+
