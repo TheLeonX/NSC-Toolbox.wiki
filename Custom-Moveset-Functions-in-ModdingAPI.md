@@ -18,6 +18,8 @@
 17. [Set Awakening Action Charge](#set-awakening-action-charge)
 18. [Color Convert](#color-convert)
 19. [HUD Control](#hud-control)
+20. [Play IA Scene](#play-ia-scene)
+21. [Change Camera Algorithm](#change-camera-algorithm)
 
 
 # Updated Vanilla functions
@@ -381,4 +383,17 @@ Change Param 2  to select mode:
 - 1 - Disable
 - 2 - Enable
 
+## Play IA Scene
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 20)
+
+This function will let you play QTE scenes from story mode in free battle./n/n
+
+Change String Param on IA Scene name to play it, for example "na_0020_000" or "d04_020".
+
+## Change Camera Algorithm
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 21)
+
+This function will let you restore camera functionality after playing IA Scene.
+
+No params required.
 
