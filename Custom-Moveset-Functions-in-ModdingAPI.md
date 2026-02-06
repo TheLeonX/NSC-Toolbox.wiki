@@ -404,9 +404,6 @@ No params required.
 
 This function will let you play any PL_ANM in game.
 
-Change Param 2 to select player:
-- 0 - Player
-- 1 - Enemy
 
 Change String Param to select PL_ANM, for example "ATK01", "ATK_FAR00", "SKL01_ACT_1".
 
