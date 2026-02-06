@@ -20,6 +20,8 @@
 19. [HUD Control](#hud-control)
 20. [Play IA Scene](#play-ia-scene)
 21. [Change Camera Algorithm](#change-camera-algorithm)
+22. [Play PL_ANM](#play-pl_anm)
+22. [Play Action](#play-action)
 
 
 # Updated Vanilla functions
@@ -397,3 +399,24 @@ This function will let you restore camera functionality after playing IA Scene.
 
 No params required.
 
+## Play PL_ANM
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 22)
+
+This function will let you play any PL_ANM in game.
+
+Change Param 2 to select player:
+- 0 - Player
+- 1 - Enemy
+
+Change String Param to select PL_ANM, for example "ATK01", "ATK_FAR00", "SKL01_ACT_1".
+
+## Play Action
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 23)
+
+This function will let you play any action in game.
+
+Change Param 2 to select player:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 to select action id.
