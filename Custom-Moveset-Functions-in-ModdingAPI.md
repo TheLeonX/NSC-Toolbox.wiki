@@ -21,7 +21,9 @@
 20. [Play IA Scene](#play-ia-scene)
 21. [Change Camera Algorithm](#change-camera-algorithm)
 22. [Play PL_ANM](#play-pl_anm)
-22. [Play Action](#play-action)
+23. [Play Action](#play-action)
+24. [Play Face Animation](#play-face-animation)
+25. [Play Face Animation Timed](#play-face-animation-timed)
 
 
 # Updated Vanilla functions
@@ -417,3 +419,27 @@ Change Param 2 to select player:
 - 1 - Enemy
 
 Change Param 3 to select action id.
+
+## Play Face Animation
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 24)
+
+This function will let you play any animation on top of another animation.
+
+Change String Param to select PL_ANM with face animation, for example "FACE_SPEAK", "ATK_FAR00", "SKL01_ACT_1".
+
+Change Param 2 to select player:
+- 0 - Player
+- 1 - Enemy
+
+## Play Face Animation Timed
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 25)
+
+This function will let you play any animation on top of another animation.
+
+Change String Param to select PL_ANM with face animation, for example "FACE_SPEAK", "ATK_FAR00", "SKL01_ACT_1".
+
+Change Param 2 to select player:
+- 0 - Player
+- 1 - Enemy
+
+Change Param 3 to set duration in frames.
