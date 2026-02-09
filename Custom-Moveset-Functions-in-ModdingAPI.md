@@ -244,8 +244,6 @@ Change Param 2 value for applying effect:
 - 0 - Disable
 - 1 - Enable
 
-> [!CAUTION]
-> This function disabling Kaguya's D-Pad animation. For returning it back, add this function in PL_ANM_NUT with enabled param 2. If you don't use this function, it won't affect Kaguya's D-Pad animation.
 
 ## Enable Control Function
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 14)
