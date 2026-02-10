@@ -418,6 +418,10 @@ Change Param 2 to select player:
 
 Change Param 3 to select action id.
 
+Change String Param to select PL_ANM, for example "ATK01", "ATK_FAR00", "SKL01_ACT_1".
+If String Param is empty, it will use default PL_ANM entry for selected action.
+
+
 ## Play Face Animation
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 24)
 
