@@ -24,7 +24,7 @@
 23. [Play Action](#play-action)
 24. [Play Face Animation](#play-face-animation)
 25. [Play Face Animation Timed](#play-face-animation-timed)
-
+26. [Play Voice String](#play-voice-string)
 
 # Updated Vanilla functions
 1. [Switch Moveset Function](#switch-moveset-function)
@@ -445,3 +445,14 @@ Change Param 2 to select player:
 - 1 - Enemy
 
 Change Param 3 to set duration in frames.
+
+## Play Voice String
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 26)
+
+This function will let you play voice line using string (if it can't find voice line, it will use first voice line from pl file).
+
+Change String Param to select voice line, for example: "S_PL_ATK_cmn_vS_rv", "S_PL_ATK_cmbUp", "S_PL_etc_a" and etc.
+
+Change Param 2 to select player:
+- 0 - Player
+- 1 - Enemy
