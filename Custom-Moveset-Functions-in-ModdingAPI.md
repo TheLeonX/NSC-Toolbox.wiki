@@ -274,6 +274,8 @@ Change Param 3 for selecting action:
 - 15 - Awakening
 - 16 - Supports
 - 17 - Counter Attack
+- 18 - Chakra Shurikens (PL_ANM_PRJ_CHA_LAND)
+- 19 - Tilt (PL_ANM_ATK_FAR and PL_ANM_ATK_FAR_ANOTHER)
 
 ## Disable Control Function
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 15)
@@ -303,6 +305,8 @@ Change Param 3 for selecting action:
 - 15 - Awakening
 - 16 - Supports
 - 17 - Counter Attack
+- 18 - Chakra Shurikens (PL_ANM_PRJ_CHA_LAND)
+- 19 - Tilt (PL_ANM_ATK_FAR and PL_ANM_ATK_FAR_ANOTHER)
 
 ## Change Control Timed Function
 > (236 = ME_ENEMY_DISP_OFF, Param 1 = 16)
@@ -332,6 +336,8 @@ Change Param 3 for selecting action:
 - 15 - Awakening
 - 16 - Supports
 - 17 - Counter Attack
+- 18 - Chakra Shurikens (PL_ANM_PRJ_CHA_LAND)
+- 19 - Tilt (PL_ANM_ATK_FAR and PL_ANM_ATK_FAR_ANOTHER)
 
 Change Param 4 for setting duration in seconds.
 
