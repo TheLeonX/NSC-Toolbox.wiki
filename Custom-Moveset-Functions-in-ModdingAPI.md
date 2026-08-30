@@ -25,6 +25,9 @@
 24. [Play Face Animation](#play-face-animation)
 25. [Play Face Animation Timed](#play-face-animation-timed)
 26. [Play Voice String](#play-voice-string)
+27. [Start Deflect](#start-deflect)
+28. [Stop Deflect](#stop-deflect)
+29. [Switch Projectiles Target](#switch-projectiles-target)
 
 # Updated Vanilla functions
 1. [Switch Moveset Function](#switch-moveset-function)
@@ -462,3 +465,21 @@ Change String Param to select voice line, for example: "S_PL_ATK_cmn_vS_rv", "S_
 Change Param 2 to select player:
 - 0 - Player
 - 1 - Enemy
+
+
+## Start Deflect
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 27)
+
+This function will let you deflect projectiles which will hit you back to sender.
+
+
+## Stop Deflect
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 28)
+
+This function will let you stop effect of "Start Deflect" function.
+
+## Switch Projectiles Target
+> (236 = ME_ENEMY_DISP_OFF, Param 1 = 29)
+
+This function will let you change owner of active enemy projectiles.
+
